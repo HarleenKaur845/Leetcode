@@ -1,0 +1,13 @@
+class Solution(object):
+    def isPalindromic(self, s):
+        Ascii=[]
+        for i in s:
+            Ascii.append(ord(i))
+        s2=""
+        for j in Ascii:
+            s2+=format(j,'08b')
+        if s2==s2[::-1]:
+            return True
+        return False
+
+        
