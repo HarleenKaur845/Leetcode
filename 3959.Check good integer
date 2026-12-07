@@ -1,0 +1,11 @@
+class Solution(object):
+    def checkGoodInteger(self, n):
+        a=0
+        b=0
+        while n>0:
+            d=n%10
+            a+=d
+            b+=d*d
+            n=n//10
+        c=b-a
+        return c>=50
