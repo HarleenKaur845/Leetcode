@@ -1,0 +1,10 @@
+class Solution(object):
+    def differenceOfSum(self, nums):
+        Sum=sum(nums)
+        digit_sum=0
+        for i in nums:
+            while i>0:
+                d=i % 10
+                digit_sum += d
+                i=i//10
+        return (abs(Sum) - abs(digit_sum))
