@@ -1,0 +1,17 @@
+class Solution(object):
+    def countEven(self, num):
+        count=0
+        for i in range(1,num+1):
+            Sum=0
+            n=i
+            while n>0:
+                
+                d= n % 10
+                Sum+=d
+                n=n//10
+            if Sum % 2==0:
+                count +=1
+        return count
+
+
+
