@@ -1,0 +1,10 @@
+class Solution(object):
+    def splitWordsBySeparator(self, words, separator):
+        ans=[]
+        for i in words:
+            b=i.split(separator)
+            for j in b:
+                if j != "":
+                    ans.append(j)
+        return ans
+        
