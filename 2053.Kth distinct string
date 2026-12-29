@@ -1,0 +1,13 @@
+from collections import Counter
+class Solution(object):
+    def kthDistinct(self, arr, k):
+        
+        count=0
+        c=Counter(arr)
+        for i in arr:
+            if c[i]==1:
+                count+=1
+                if count==k:
+                    return i
+        return ""
+        
